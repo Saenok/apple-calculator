@@ -1,0 +1,88 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #f0f0f3;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.calculator {
+    width: 320px;
+    padding: 20px;
+    border-radius: 40px;
+    background: #f0f0f3;
+    box-shadow: 
+        -10px -10px 20px #ffffff,
+        10px 10px 20px #d9d9d9;
+}
+
+.display {
+    margin-bottom: 25px;
+}
+
+.display input {
+    width: 100%;
+    height: 80px;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #333;
+    font-size: 56px;
+    text-align: right;
+    padding: 0 10px;
+    box-sizing: border-box;
+}
+
+.keys {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.key {
+    width: 60px;
+    height: 60px;
+    border: none;
+    outline: none;
+    border-radius: 50%;
+    font-size: 24px;
+    cursor: pointer;
+    background: #f0f0f3;
+    color: #555;
+    box-shadow: 
+        -5px -5px 10px #ffffff,
+        5px 5px 10px #d9d9d9;
+    transition: all 0.1s ease-in-out;
+}
+
+.key:active {
+    box-shadow: 
+        inset -5px -5px 10px #ffffff,
+        inset 5px 5px 10px #d9d9d9;
+    font-size: 22px;
+}
+
+.key.function {
+    color: #f57c00;
+}
+
+.key.operator {
+    background: #f57c00;
+    color: #fff;
+    box-shadow: 
+        -5px -5px 10px #ff9f4d,
+        5px 5px 10px #c46300;
+}
+
+.key.operator:active {
+     box-shadow: 
+        inset -5px -5px 10px #ff9f4d,
+        inset 5px 5px 10px #c46300;
+}
+
+.key.zero {
+    grid-column: span 2;
+    width: auto;
+    border-radius: 30px;
+}
